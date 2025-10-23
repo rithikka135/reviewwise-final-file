@@ -1,0 +1,11 @@
+streamlit
+pandas
+matplotlib
+wordcloud
+altair
+textblob
+sqlalchemy
+pymysql
+transformers
+torch
+requests
